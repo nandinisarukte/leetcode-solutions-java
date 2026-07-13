@@ -4,4 +4,6 @@ This folder contains Java solutions to array problems.
 
 ## Problems Solved
 
-- ✅ Move Zeroes
+-  Move Zeroes
+-  Best Time to Buy and Sell Stock
+
