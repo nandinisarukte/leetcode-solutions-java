@@ -6,4 +6,5 @@ This folder contains Java solutions to array problems.
 
 -  Move Zeroes
 -  Best Time to Buy and Sell Stock
+-  Two sum
 
